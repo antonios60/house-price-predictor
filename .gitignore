@@ -1,0 +1,16 @@
+# Python / Virtual Environment
+.venv/
+__pycache__/
+*.pyc
+
+# Node / Frontend
+node_modules/
+dist/
+.env
+
+# VS Code / OS files
+.vscode/
+.DS_Store
+
+*.pkl
+*.csv
